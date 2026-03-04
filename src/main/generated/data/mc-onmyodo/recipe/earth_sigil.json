@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mc-onmyodo:blank_sigil"
+    },
+    {
+      "tag": "mc-onmyodo:earth_items"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mc-onmyodo:earth_sigil"
+  }
+}

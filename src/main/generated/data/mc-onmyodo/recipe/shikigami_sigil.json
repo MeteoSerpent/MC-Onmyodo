@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mc-onmyodo:blank_sigil"
+    },
+    {
+      "item": "minecraft:armor_stand"
+    },
+    {
+      "item": "mc-onmyodo:blank_sigil"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mc-onmyodo:shikigami_sigil"
+  }
+}
