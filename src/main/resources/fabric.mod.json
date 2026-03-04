@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "mc-onmyodo",
+	"version": "${version}",
+	"name": "MC Onmyōdō",
+	"description": "Simple mod that adds some Shinto/Onmyodo adjacent items and mechanics",
+	"authors": [
+		"MeteoSerpent"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mc-onmyodo/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.meteoserpent.onmyodo.MCOnmyodo"
+		],
+		"fabric-datagen": [
+			"net.meteoserpent.onmyodo.MCOnmyodoDataGenerator"
+		],
+		"client": [
+			"net.meteoserpent.onmyodo.MCOnmyodoClient"
+		]
+	},
+	"mixins": [
+		"mc-onmyodo.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
