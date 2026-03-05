@@ -26,6 +26,6 @@ public class ModModelProvider extends FabricModelProvider {
         itemModelGenerator.register(ModItems.EARTH_SIGIL, Models.GENERATED);
         itemModelGenerator.register(ModItems.WARD_SIGIL, Models.GENERATED);
         itemModelGenerator.register(ModItems.SHIKIGAMI_SIGIL, Models.GENERATED);
-        itemModelGenerator.register(ModItems.EXPLOSION_SIGIL, Models.GENERATED);
+        itemModelGenerator.register(ModItems.METAL_SIGIL, Models.GENERATED);
     }
 }

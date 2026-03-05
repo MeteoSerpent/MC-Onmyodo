@@ -58,7 +58,7 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 .input(ModItems.BLANK_SIGIL)
                 .criterion(hasItem(ModItems.BLANK_SIGIL), conditionsFromItem(ModItems.BLANK_SIGIL))
                 .offerTo(recipeExporter);
-        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.EXPLOSION_SIGIL, 1)
+        ShapelessRecipeJsonBuilder.create(RecipeCategory.MISC, ModItems.METAL_SIGIL, 1)
                 .input(ModItems.BLANK_SIGIL)
                 .input(Items.GUNPOWDER)
                 .input(Items.SAND)
